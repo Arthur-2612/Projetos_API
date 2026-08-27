@@ -1,0 +1,5 @@
+**/node_modules/
+**/.git-backup/
+.env
+.env.*
+!.env.example
